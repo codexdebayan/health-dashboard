@@ -1,0 +1,151 @@
+﻿Panel,Parameter,Unit,Nov_2025,Feb_2026,Apr_2026,Sep_2026,Dec_2026
+Lipid,Total cholesterol,mg/dL,199,191.4,,164,171
+Lipid,Triglycerides,mg/dL,172,234.9,,161,172
+Lipid,HDL cholesterol,mg/dL,42,47.85,,31,33
+Lipid,LDL cholesterol,mg/dL,122.6,96.57,,100.80,104
+Lipid,VLDL cholesterol,mg/dL,34.4,46.98,,32.20,34
+Lipid,Non-HDL cholesterol,mg/dL,157,143.55,,,138
+Lipid,Total cholesterol / HDL,ratio,4.74,4.00,,5.29,5.2
+Lipid,LDL / HDL,ratio,2.92,,,3.25,3.2
+Lipid,HDL / LDL,ratio,0.34,,,,0.3
+Thyroid,TSH,µIU/mL,11.29; 14.30,5.26,,2.12,1.58
+Thyroid,Total T3,ng/mL,1.28,,,1.18,0.9
+Thyroid,Total T4,µg/dL,6.9,,,7.5,8.63
+Liver,ALT (SGPT),U/L,83,,,,84
+Liver,AST (SGOT),U/L,49,,,,44
+Liver,ALP,U/L,186,,,,162
+Liver,GGT,U/L,83,,,,54
+Liver,Total bilirubin,mg/dL,1.00,,,,0.72
+Liver,Direct bilirubin,mg/dL,0.38,,,,0.18
+Liver,Indirect bilirubin,mg/dL,0.62,,,,0.54
+Liver,Total protein,g/dL,7.6,,,,7.42
+Liver,Albumin,g/dL,4.59,,,,4.47
+Liver,Globulin,g/dL,3.01,,,,3
+Liver,AST / ALT,ratio,0.59,,,,0.5
+Liver,Albumin / globulin,ratio,1.52,,,,1.5
+Kidney,Urea,mg/dL,25.252,,,,24
+Kidney,BUN,mg/dL,11.8,,,,11.2
+Kidney,Creatinine,mg/dL,0.89,,,,0.84
+Kidney,Uric acid,mg/dL,7,,,,7.3
+Kidney,Calcium,mg/dL,9,,,,9.4
+Kidney,Phosphorus,mg/dL,3.1,,,,3.2
+Kidney,BUN / creatinine,ratio,13.26,,,,13.3
+Kidney,Urea / creatinine,ratio,28.37,,,,
+Kidney,eGFR,mL/min/1.73 m²,124.25,,,,125.7
+Electrolytes,Sodium,mmol/L,136,,,,134
+Electrolytes,Potassium,mmol/L,3.9,,,,4.4
+Electrolytes,Chloride,mmol/L,102,,,,101
+Glucose,Fasting glucose,mg/dL,82,,,,88
+Glucose,Mean blood glucose,mg/dL,,,,,100
+Glucose,HbA1c,%,,,,,5.1
+CBC,Hemoglobin,g/dL,16.2,,,,15.3
+CBC,MCHC,g/dL,34.2,,,,32.9
+CBC,Hematocrit (PCV),%,47.5,,,,46.5
+CBC,RDW-CV,%,14.1,,,,13.7
+CBC,Neutrophils,%,62.8,,,,59.5
+CBC,Lymphocytes,%,28.3,,,,33.4
+CBC,Monocytes,%,7.3,,,,5.4
+CBC,Eosinophils,%,1.4,,,,1.3
+CBC,Basophils,%,0.2,,,,0.4
+CBC,Plateletcrit (PCT),%,0.2,,,,0.31
+CBC,P-LCR,%,24.1,,,,
+CBC,RBC count,10^6/µL,5.6,,,,5.33
+CBC,WBC count (TLC),10^3/µL,8.8,,,,7.110
+CBC,Absolute neutrophils,10^3/µL,5.53,,,,4.230
+CBC,Absolute lymphocytes,10^3/µL,2.49,,,,2.375
+CBC,Absolute monocytes,10^3/µL,0.64,,,,0.384
+CBC,Absolute eosinophils,10^3/µL,0.12,,,,0.092
+CBC,Absolute basophils,10^3/µL,0.02,,,,0.028
+CBC,Platelet count,10^3/µL,289,,,,301
+CBC,P-LCC,10^3/µL,70,,,,
+CBC,MCV,fL,85.7,,,,87.3
+CBC,RDW-SD,fL,39.3,,,,
+CBC,MPV,fL,8.6,,,,10.2
+CBC,PDW,fL,14,,,,
+CBC,MCH,pg,29.3,,,,28.7
+CBC,Mentzer index,index,15.3,,,,16.4
+CBC,Sehgal index,index,,,,,1429.9
+CBC,Neutrophil / lymphocyte ratio,index,,,,,1.8
+Inflammation,ESR,mm/h,,,,,3
+Inflammation,hs-CRP,mg/L,,,,,4.21
+Iron,Iron,µg/dL,107,,,,132
+Iron,TIBC,µg/dL,288,,,,328
+Iron,UIBC,µg/dL,181,,,,196
+Iron,Transferrin saturation,%,37.15,,,,40.2
+Vitamins,Vitamin B12,pg/mL,,,,,222
+Vitamins,25-OH vitamin D,ng/mL,,,,,16.5
+Minerals,Magnesium,mg/dL,,,,,1.9
+Urinalysis,pH,,5.5,,,,5
+Urinalysis,Specific gravity,,1.020,,,,1.02
+Urinalysis,Color,,Pale yellow,,,,
+Urinalysis,Transparency,,Clear,,,,
+Urinalysis,Deposit,,Absent,,,,
+Urinalysis,Glucose,,Negative,,,,Nil
+Urinalysis,Protein,,Negative,,,,Nil
+Urinalysis,Ketones,,Negative,,,,Nil
+Urinalysis,Blood,,Negative,,,,
+Urinalysis,Leukocyte esterase,,Negative,,,,Negative
+Urinalysis,Bilirubin,,Negative,,,,Nil
+Urinalysis,Nitrite,,Negative,,,,Negative
+Urinalysis,Urobilinogen,,Normal,,,,Normal
+Urinalysis,Crystals (unspecified),,Absent,,,,
+Urinalysis,Casts (unspecified),,Absent,,,,
+Urinalysis,Yeast,,Absent,,,,
+Urinalysis,Amorphous deposits,,Absent,,,,
+Urinalysis,Bacteria,,Absent,,,,
+Urinalysis,Protozoa,,Absent,,,,
+Urinalysis,Granular casts,,,,,,Nil
+Urinalysis,Hyaline casts,,,,,,Nil
+Urinalysis,Uric acid crystals,,,,,,Nil
+Urinalysis,Phosphate crystals,,,,,,Nil
+Urinalysis,Calcium oxalate crystals,,,,,,Nil
+Urinalysis,Amorphous urates,,,,,,Nil
+Urinalysis,Amorphous phosphates,,,,,,Nil
+Urinalysis,Volume,mL,15,,,,
+Urinalysis,Pus cells,/hpf,2-3,,,,0-1
+Urinalysis,Epithelial cells,/hpf,1-2,,,,0-2
+Urinalysis,RBC,/hpf,Absent,,,,Nil
+Echocardiogram,IVS diastolic,cm,,0.96,,,
+Echocardiogram,IVS systolic,cm,,1.36,,,
+Echocardiogram,LVID diastolic,cm,,4.47,,,
+Echocardiogram,LVID systolic,cm,,3.01,,,
+Echocardiogram,LV posterior wall diastolic,cm,,0.85,,,
+Echocardiogram,LV posterior wall systolic,cm,,1.29,,,
+Echocardiogram,TAPSE,cm,,1.7,,,
+Echocardiogram,Aortic diameter,cm,,2.3,,,
+Echocardiogram,LA diameter,cm,,3.1,,,
+Echocardiogram,EDV,mL,,91,,,
+Echocardiogram,ESV,mL,,35,,,
+Echocardiogram,Ejection fraction,%,,60,,,
+Echocardiogram,Fractional shortening,%,,30,,,
+Echocardiogram,Mitral E velocity,m/s,,0.75,,,
+Echocardiogram,Mitral A velocity,m/s,,0.50,,,
+Echocardiogram,Pulmonary valve Vmax,m/s,,0.72,,,
+Echocardiogram,Mitral E/A,ratio,,1.5,,,
+Echocardiogram,Mitral deceleration time,ms,,99,,,
+Echocardiogram,Pulmonary valve max gradient,mmHg,,2,,,
+Stress test,Peak workload,METs,,12.40,,,
+Stress test,Peak heart rate,bpm,,203,,,
+Stress test,Peak blood pressure,mmHg,,140/80,,,
+Stress test,Exercise duration,min:sec,,9:44,,,
+Stress test,Inducible ischemia,,,Negative,,,
+Renal Doppler,Right kidney length,cm,,,9.6,,
+Renal Doppler,Left kidney length,cm,,,9.4,,
+Renal Doppler,Right parenchymal thickness,cm,,,1.3,,
+Renal Doppler,Left parenchymal thickness,cm,,,1.3,,
+Renal Doppler,Right Main renal artery PSV,cm/s,,,60,,
+Renal Doppler,Right Main renal artery RI,index,,,0.57,,
+Renal Doppler,Right Segmental PSV,cm/s,,,58,,
+Renal Doppler,Right Segmental RI,index,,,0.65,,
+Renal Doppler,Right Interlobar PSV,cm/s,,,51,,
+Renal Doppler,Right Interlobar RI,index,,,0.6,,
+Renal Doppler,Right Arcuate PSV,cm/s,,,28,,
+Renal Doppler,Right Arcuate RI,index,,,0.67,,
+Renal Doppler,Left Main renal artery PSV,cm/s,,,70,,
+Renal Doppler,Left Main renal artery RI,index,,,0.63,,
+Renal Doppler,Left Segmental PSV,cm/s,,,56,,
+Renal Doppler,Left Segmental RI,index,,,0.6,,
+Renal Doppler,Left Interlobar PSV,cm/s,,,37,,
+Renal Doppler,Left Interlobar RI,index,,,0.54,,
+Renal Doppler,Left Arcuate PSV,cm/s,,,30,,
+Renal Doppler,Left Arcuate RI,index,,,0.52,,
