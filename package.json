@@ -1,0 +1,19 @@
+{
+  "name": "health-dashboard",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "test": "node --test"
+  },
+  "dependencies": {
+    "papaparse": "^5.5.3",
+    "plotly.js-dist-min": "^3.0.1"
+  },
+  "devDependencies": {
+    "vite": "^7.0.0"
+  }
+}

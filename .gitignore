@@ -1,0 +1,6 @@
+medical_test_history.csv
+__pycache__/
+*.py[cod]
+node_modules/
+dist/
+.vercel/
